@@ -24,7 +24,7 @@ inspired by simple launchers and the BlackBerry communications hub.
 | Setup difficulty | APK installation and manual permissions |
 | Documentation | In progress |
 | Current source version | 0.1.31 — experimental |
-| Latest downloadable beta | 0.1.30 beta 1 |
+| Latest downloadable beta | 0.1.31 beta 1 |
 | Local checks | 111 Kotlin checks; 294 English/Italian resource pairs; debug build and Lint pass |
 
 > [!WARNING]
@@ -135,7 +135,7 @@ captures. Tap an image to view it at full size.
 
 ## Beta testing and downloads
 
-[Download noduS 0.1.30 beta](https://github.com/issu-lab/nodus/releases/download/v0.1.30-beta.1/nodus-0.1.30-beta.zip)
+[Download noduS 0.1.31 beta](https://github.com/issu-lab/nodus/releases/download/v0.1.31-beta.1/nodus-0.1.31-beta.zip)
 
 Extract the ZIP and open the included APK on your phone. The package includes
 installation notes and full font license copies. It updates existing test
