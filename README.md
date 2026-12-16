@@ -1,6 +1,9 @@
-![noduS launcher — minimal Android launcher with a notification hub](assets/nodus-banner.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/issu-lab/nodus/main/assets/nodus-banner-dark.png">
+  <img src="https://raw.githubusercontent.com/issu-lab/nodus/main/assets/nodus-banner-light.png" alt="noduS launcher — minimal Android launcher with a notification hub" width="100%">
+</picture>
 
-![Version 0.1.30](https://img.shields.io/badge/version-0.1.30-151923)
+![Source version 0.1.31](https://img.shields.io/badge/source%20version-0.1.31-151923)
 ![Android 8 or newer](https://img.shields.io/badge/Android-8%2B-3DDC84)
 ![Experimental](https://img.shields.io/badge/status-experimental-F800FF)
 [![License MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
@@ -20,7 +23,8 @@ inspired by simple launchers and the BlackBerry communications hub.
 | Recommended for everyday use | Not yet |
 | Setup difficulty | APK installation and manual permissions |
 | Documentation | In progress |
-| Current source version | 0.1.30 — experimental GitHub beta |
+| Current source version | 0.1.31 — experimental |
+| Latest downloadable beta | 0.1.30 beta 1 |
 | Local checks | 111 Kotlin checks; 294 English/Italian resource pairs; debug build and Lint pass |
 
 > [!WARNING]

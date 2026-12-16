@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.31 — aggiornamento grafico]
+
+- Aggiornati i banner GitHub per i temi chiaro e scuro, il footer Open Homelab e la social card di noduS.
+
 ## [Prerelease GitHub v0.1.30-beta.1] - 2026-11-05
 
 - Pubblicati sorgenti, documentazione, ZIP e checksum della 0.1.30.
